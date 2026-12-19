@@ -1,5 +1,5 @@
-CREATE DATABASE IF NOT EXISTS tejasshop;
-USE tejasshop;
+CREATE DATABASE IF NOT EXISTS allinone;
+USE allinone;
 
 DROP TABLE IF EXISTS payments;
 DROP TABLE IF EXISTS order_items;
