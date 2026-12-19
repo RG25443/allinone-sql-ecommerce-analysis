@@ -1,4 +1,4 @@
-USE tejasshop;
+USE allinone;
 
 -- Customer table insert data
 INSERT INTO customers (name, email, city, signup_date) VALUES
