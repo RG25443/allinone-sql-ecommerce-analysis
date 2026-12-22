@@ -1,4 +1,4 @@
-USE tejasshop;
+USE allinone;
 
 -- 1. Order Status Breakdown: Count how many orders are Delivered, Cancelled, and Pending
 SELECT order_status, COUNT(*) AS total_orders
